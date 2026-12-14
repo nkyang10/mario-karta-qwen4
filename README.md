@@ -100,6 +100,7 @@ Hold accelerate as the countdown hits **GO!** for a start boost.
 pnpm test              # headless simulation: drift tiers, AI, laps, items
 pnpm run test:browser  # menu → race → HUD → keyboard input in real Edge
 node test/finish.js    # full 3-lap race through to the results screen
+node test/public.js    # verifies the live GitHub Pages deployment
 ```
 
 ## Project layout
@@ -125,6 +126,7 @@ test/
   smoke.js          headless physics/AI/race simulation
   browser.js        real-browser UI/interaction test (puppeteer + Edge)
   finish.js         full race-to-results flow test
+  public.js         verifies the live GitHub Pages deployment
 ```
 
 ## Research sources
